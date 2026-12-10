@@ -64,7 +64,7 @@ and the real-data demo is in [`docs/presentation.pptx`](docs/presentation.pptx).
 ## Quickstart
 
 ```bash
-git clone https://github.com/<your-username>/crypto-tx-forensics.git
+git clone https://github.com/EmreTheConq7ueror/crypto-tx-forensics.git
 cd crypto-tx-forensics
 pip install -e ".[dev]"
 
